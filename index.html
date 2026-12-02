@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#163568">
+  <meta name="description" content="Explore Santa's CAD Lab Designs: student-designed keychains and ornaments for Winterfest. Browse every design in green, red, clear and frosted acrylic.">
+  <title>Santa's CAD Lab Designs</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="scripts/catalogue.js" defer></script>
+  <script src="scripts/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the collection</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="Santa's CAD Lab Designs — all collections">
+        <svg class="brand-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="currentColor"/><g stroke="#fff" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M24 11v26M13 17.5l22 13M13 30.5l22-13M20 14l4 4 4-4M20 34l4-4 4 4M14 22l5-1-1-5M34 26l-5 1 1 5M18 32l1-5-5-1M30 16l-1 5 5 1"/></g></svg>
+        <span>Santa's CAD Lab<span class="brand-small">DESIGNS</span></span>
+      </a>
+      <span class="header-note">Made for <strong>Winterfest</strong></span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="home-view shell" id="home-view" aria-labelledby="home-heading">
+      <div class="hero">
+        <div>
+          <p class="eyebrow"><span class="tiny-star" aria-hidden="true">✦</span> THE WINTERFEST COLLECTION</p>
+          <h1 id="home-heading">Santa's CAD Lab <em>Designs</em></h1>
+        </div>
+        <div class="hero-note">
+          <p>Small gifts. Big imagination.</p>
+          <p class="hero-description">Explore our Grade 6 laser-cut keychains and ornaments. Find a design you love, then choose your finish.</p>
+          <div class="finish-key" aria-label="Available in green, red, clear and frosted acrylic"><span class="mini-swatch green"></span><span class="mini-swatch red"></span><span class="mini-swatch clear"></span><span class="mini-swatch frosted"></span><span>Four acrylic finishes</span></div>
+        </div>
+      </div>
+      <h2 class="sr-only">Choose a collection</h2>
+      <div class="collection-grid" id="collection-grid"></div>
+      <div class="booth-note">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v5a3 3 0 0 0 0 6v5H4v-5a3 3 0 0 0 0-6V4Z"/><path d="M15 7v2m0 2v2m0 2v2"/></svg>
+        <p><strong>Found your favourite?</strong> Place your order in Jinshuju and enter the design code, colour choice, and custom text before placing your order.</p>
+      </div>
+      <noscript><p class="noscript-message">Please enable JavaScript to browse the designs and switch between acrylic finishes.</p></noscript>
+    </section>
+
+    <section class="viewer-view shell" id="viewer-view" aria-labelledby="viewer-heading" hidden>
+      <div class="viewer-navigation">
+        <button class="text-button all-collections" id="all-collections" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>All collections</button>
+        <nav class="category-nav" id="category-nav" aria-label="Ornament and keychain collections"></nav>
+      </div>
+      <div class="viewer-heading-row">
+        <div><p class="eyebrow" id="collection-eyebrow">THE COLLECTION</p><h1 id="viewer-heading" tabindex="-1">Keychains</h1></div>
+        <p class="design-count" id="design-count">Design 1 of 13</p>
+      </div>
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Design gallery">
+        <button class="carousel-arrow previous" id="previous-design" type="button" aria-label="Previous design" title="Previous design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg></button>
+        <figure class="product-figure" id="product-figure">
+          <div class="photo-frame is-loading" id="photo-frame">
+            <span class="photo-code" id="photo-code">K01</span>
+            <button class="photo-button" id="enlarge-image" type="button" aria-label="Enlarge design image" disabled>
+              <img id="product-image" width="1254" height="1254" alt="" decoding="async" fetchpriority="high">
+              <span class="zoom-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>View larger</span>
+            </button>
+            <div class="image-loading" id="image-loading" aria-hidden="true"><span class="loading-ring"></span><span>Loading your design…</span></div>
+            <div class="image-error" id="image-error" role="alert" hidden><strong>This image could not load.</strong><span>Check your connection and try again.</span><button id="retry-image" class="solid-button" type="button">Try again</button></div>
+          </div>
+          <figcaption class="product-caption"><span>Design <strong id="design-code">K01</strong></span><span id="image-finish">Frosted acrylic</span></figcaption>
+        </figure>
+        <button class="carousel-arrow next" id="next-design" type="button" aria-label="Next design" title="Next design"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg></button>
+      </div>
+      <div class="viewer-controls">
+        <div class="finish-heading"><h2 id="finish-heading">Choose a finish</h2><span class="swipe-hint">Swipe or use the arrows to browse</span></div>
+        <div class="finish-controls" id="finish-controls" role="group" aria-labelledby="finish-heading"></div>
+        <div class="jump-heading"><span id="jump-label">Jump to a design</span><span id="design-range"></span></div>
+        <div class="design-strip" id="design-strip" role="group" aria-labelledby="jump-label"></div>
+      </div>
+      <p class="sr-only" id="gallery-status" aria-live="polite" aria-atomic="true"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer shell"><span>Designed by Grade 6 students. Made with autoCAD and endless imagination.</span><span>Santa's CAD Lab Designs</span></footer>
+  <dialog class="zoom-dialog" id="zoom-dialog" aria-labelledby="zoom-title">
+    <div class="zoom-header"><div><p class="eyebrow">A CLOSER LOOK</p><h2 id="zoom-title">Design K01</h2></div><button class="close-zoom" id="close-zoom" type="button" aria-label="Close enlarged image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <img id="zoom-image" width="1254" height="1254" alt="">
+    <p class="zoom-help">Your original design, up close.</p>
+  </dialog>
+</body>
+</html>

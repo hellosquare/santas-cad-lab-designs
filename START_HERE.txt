@@ -1,0 +1,35 @@
+SANTA'S CAD LAB DESIGNS
+
+Your complete website is in this folder, including all 120 approved product images.
+
+FIRST: PREVIEW IT
+1. Extract/unzip the whole download.
+2. Open this folder and double-click index.html.
+3. Try each collection, the left/right buttons and the four finish buttons.
+
+NEXT: PUT IT ONLINE
+1. Put the CONTENTS of this folder into a GitHub repository.
+   index.html must be at the top level, with styles.css, scripts and assets beside it.
+2. Import that repository into Vercel.
+3. Use these settings (also included in vercel.json):
+   Framework Preset: Other
+   Root Directory: repository root
+   Build Command: leave empty
+   Output Directory: . (one full stop)
+   Install Command: leave empty
+4. Deploy, then open Vercel's website link on your phone.
+
+Read DEPLOY_TO_VERCEL.md for the full upload steps.
+GitHub Desktop can upload everything together.
+If uploading in a browser, upload the four image folders separately; the guide shows where each folder goes.
+
+COLLECTIONS
+Keychains: K01-K13 (13 designs)
+Ball ornaments: C01-C07 (7 designs)
+Ellipse ornaments: E01-E05 (5 designs)
+Gourd ornaments: G01-G05 (5 designs)
+Each design has Green, Red, Clear and Frosted finishes.
+
+The website asks customers to place their order in Jinshuju with the design code, colour choice and custom text.
+
+Read README.md for the file list and instructions for small edits.
